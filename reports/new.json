@@ -1,0 +1,758 @@
+{
+ "summary": {
+  "model": "qwen3.5:9b",
+  "messages": 40,
+  "read_right": 33,
+  "marked_as_doubtful": 1,
+  "wrong_and_not_marked": 6,
+  "seconds_each": 4.6,
+  "groups": {
+   "someone_must_be_asked": [
+    107,
+    182
+   ],
+   "a_time_suits_all": [
+    74,
+    118
+   ]
+  }
+ },
+ "rows": [
+  {
+   "text": "tues after 5pm works, or weds after 5pm",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "tues after 5pm works",
+     "kind": "can",
+     "days": [
+      "Tue"
+     ],
+     "start": "17:00",
+     "end": "24:00"
+    },
+    {
+     "quote": "or weds after 5pm",
+     "kind": "can",
+     "days": [
+      "Wed"
+     ],
+     "start": "17:00",
+     "end": "24:00"
+    }
+   ]
+  },
+  {
+   "text": "cant do mon or tue, crazy week at work",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "cant do mon or tue",
+     "kind": "cannot",
+     "days": [
+      "Mon",
+      "Tue"
+     ],
+     "start": "00:00",
+     "end": "24:00"
+    }
+   ]
+  },
+  {
+   "text": "I'm free Friday between 10am and 2pm and that's it",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "I'm free Friday between 10am and 2pm and that's it",
+     "kind": "can",
+     "days": [
+      "Fri"
+     ],
+     "start": "10:00",
+     "end": "14:00"
+    }
+   ]
+  },
+  {
+   "text": "Every day but Saturday is fine",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "Every day but Saturday is fine",
+     "kind": "can",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sun"
+     ],
+     "start": "00:00",
+     "end": "24:00"
+    }
+   ]
+  },
+  {
+   "text": "Wednesday I have a flight at 13:00, back Thursday night. Rest of the week I'm around",
+   "ok": false,
+   "check": [],
+   "rules": [
+    {
+     "quote": "Wednesday I have a flight at 13:00",
+     "kind": "cannot",
+     "days": [
+      "Wed"
+     ],
+     "start": "00:00",
+     "end": "13:00"
+    },
+    {
+     "quote": "back Thursday night",
+     "kind": "cannot",
+     "days": [
+      "Thu"
+     ],
+     "start": "00:00",
+     "end": "24:00"
+    }
+   ]
+  },
+  {
+   "text": "not a morning person, please nothing before 11",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "not a morning person, please nothing before 11",
+     "kind": "cannot",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "start": "00:00",
+     "end": "11:00"
+    }
+   ]
+  },
+  {
+   "text": "Tomorrow evening from 6:30 would be perfect, can't do the other days",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "Tomorrow evening from 6:30 would be perfect",
+     "kind": "can",
+     "days": [
+      "Wed"
+     ],
+     "start": "18:30",
+     "end": "24:00"
+    },
+    {
+     "quote": "can't do the other days",
+     "kind": "cannot",
+     "days": [
+      "Mon",
+      "Tue",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "start": "00:00",
+     "end": "24:00"
+    }
+   ]
+  },
+  {
+   "text": "I could do Sunday but honestly I'd prefer not to",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "I could do Sunday but honestly I'd prefer not to",
+     "kind": "rather_not",
+     "days": [
+      "Sun"
+     ],
+     "start": "00:00",
+     "end": "24:00"
+    }
+   ]
+  },
+  {
+   "text": "My course is Tue and Thu 18:00-19:30, otherwise free",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "My course is Tue and Thu 18:00-19:30",
+     "kind": "cannot",
+     "days": [
+      "Tue",
+      "Thu"
+     ],
+     "start": "18:00",
+     "end": "19:30"
+    }
+   ]
+  },
+  {
+   "text": "Monday to Friday I only have time between 12 and 1",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "Monday to Friday I only have time between 12 and 1",
+     "kind": "can",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+     ],
+     "start": "12:00",
+     "end": "13:00"
+    }
+   ]
+  },
+  {
+   "text": "haha ok, who brings the snacks?",
+   "ok": true,
+   "check": [],
+   "rules": []
+  },
+  {
+   "text": "I'm flexible, you pick",
+   "ok": true,
+   "check": [],
+   "rules": []
+  },
+  {
+   "text": "Thursday after 8pm, or anytime Saturday",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "Thursday after 8pm",
+     "kind": "can",
+     "days": [
+      "Thu"
+     ],
+     "start": "20:00",
+     "end": "24:00"
+    },
+    {
+     "quote": "anytime Saturday",
+     "kind": "can",
+     "days": [
+      "Sat"
+     ],
+     "start": "00:00",
+     "end": "24:00"
+    }
+   ]
+  },
+  {
+   "text": "I look after grandma on Wednesdays until 17:00",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "I look after grandma on Wednesdays until 17:00",
+     "kind": "cannot",
+     "days": [
+      "Wed"
+     ],
+     "start": "00:00",
+     "end": "17:00"
+    }
+   ]
+  },
+  {
+   "text": "weekends only, and not before noon",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "weekends only",
+     "kind": "can",
+     "days": [
+      "Sat",
+      "Sun"
+     ],
+     "start": "00:00",
+     "end": "24:00"
+    },
+    {
+     "quote": "not before noon",
+     "kind": "cannot",
+     "days": [
+      "Sat",
+      "Sun"
+     ],
+     "start": "00:00",
+     "end": "12:00"
+    }
+   ]
+  },
+  {
+   "text": "Friday night I have a concert, starts at 9, I leave home at 8",
+   "ok": false,
+   "check": [
+    "9:00"
+   ],
+   "rules": [
+    {
+     "quote": "Friday night I have a concert, starts at 9, I leave home at 8",
+     "kind": "cannot",
+     "days": [
+      "Fri"
+     ],
+     "start": "08:00",
+     "end": "24:00"
+    }
+   ]
+  },
+  {
+   "text": "salı 18:30 dan sonra olur bana",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "salı 18:30 dan sonra olur bana",
+     "kind": "can",
+     "days": [
+      "Tue"
+     ],
+     "start": "18:30",
+     "end": "24:00"
+    }
+   ]
+  },
+  {
+   "text": "Çarşamba ve cuma günleri çalışıyorum, diğer günler boşum",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "Çarşamba ve cuma günleri çalışıyorum",
+     "kind": "cannot",
+     "days": [
+      "Wed",
+      "Fri"
+     ],
+     "start": "00:00",
+     "end": "24:00"
+    }
+   ]
+  },
+  {
+   "text": "Yarın olmaz, sınavım var. Ondan sonrası serbest",
+   "ok": false,
+   "check": [],
+   "rules": [
+    {
+     "quote": "Yarın olmaz, sınavım var. Ondan sonrası serbest",
+     "kind": "cannot",
+     "days": [
+      "Tue"
+     ],
+     "start": "00:00",
+     "end": "24:00"
+    },
+    {
+     "quote": "Yarın olmaz, sınavım var. Ondan sonrası serbest",
+     "kind": "can",
+     "days": [
+      "Tue"
+     ],
+     "start": "16:00",
+     "end": "24:00"
+    }
+   ]
+  },
+  {
+   "text": "Cumartesi 11 ile 15 arası uygunum, başka zamanım yok",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "Cumartesi 11 ile 15 arası uygunum, başka zamanım yok",
+     "kind": "can",
+     "days": [
+      "Sat"
+     ],
+     "start": "11:00",
+     "end": "15:00"
+    }
+   ]
+  },
+  {
+   "text": "Pazar kahvaltıya gidiyoruz, 13'e kadar yokum",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "Pazar kahvaltıya gidiyoruz, 13'e kadar yokum",
+     "kind": "cannot",
+     "days": [
+      "Sun"
+     ],
+     "start": "00:00",
+     "end": "13:00"
+    }
+   ]
+  },
+  {
+   "text": "Tamamdır, teşekkürler!",
+   "ok": true,
+   "check": [],
+   "rules": []
+  },
+  {
+   "text": "Hafta içi akşamları 20:00'den sonra müsaitim",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "Hafta içi akşamları 20:00'den sonra müsaitim",
+     "kind": "can",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+     ],
+     "start": "20:00",
+     "end": "24:00"
+    }
+   ]
+  },
+  {
+   "text": "Perşembe akşamı maç var, mecbur kalırsak izlemem",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "Perşembe akşamı maç var, mecbur kalırsak izlemem",
+     "kind": "rather_not",
+     "days": [
+      "Thu"
+     ],
+     "start": "18:00",
+     "end": "24:00"
+    }
+   ]
+  },
+  {
+   "text": "Her gün 9-18 çalışıyorum",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "Her gün 9-18 çalışıyorum",
+     "kind": "cannot",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "start": "09:00",
+     "end": "18:00"
+    }
+   ]
+  },
+  {
+   "text": "Pazartesi 16:00'da çıkmam gerekiyor, salı hiç yokum",
+   "ok": false,
+   "check": [],
+   "rules": [
+    {
+     "quote": "Pazartesi 16:00'da çıkmam gerekiyor",
+     "kind": "cannot",
+     "days": [
+      "Mon"
+     ],
+     "start": "00:00",
+     "end": "16:00"
+    },
+    {
+     "quote": "salı hiç yokum",
+     "kind": "cannot",
+     "days": [
+      "Tue"
+     ],
+     "start": "00:00",
+     "end": "24:00"
+    }
+   ]
+  },
+  {
+   "text": "Bana cuma olur, saat 14'ten önce ama",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "Bana cuma olur, saat 14'ten önce ama",
+     "kind": "can",
+     "days": [
+      "Fri"
+     ],
+     "start": "00:00",
+     "end": "14:00"
+    }
+   ]
+  },
+  {
+   "text": "Çalışmıyorum bu hafta, istediğiniz zaman",
+   "ok": true,
+   "check": [],
+   "rules": []
+  },
+  {
+   "text": "Cümə günü axşam 7-dən sonra gələ bilərəm, başqa gün yox",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "Cümə günü axşam 7-dən sonra gələ bilərəm, başqa gün yox",
+     "kind": "can",
+     "days": [
+      "Fri"
+     ],
+     "start": "19:00",
+     "end": "24:00"
+    }
+   ]
+  },
+  {
+   "text": "Çərşənbə günü olmaz",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "Çərşənbə günü olmaz",
+     "kind": "cannot",
+     "days": [
+      "Wed"
+     ],
+     "start": "00:00",
+     "end": "24:00"
+    }
+   ]
+  },
+  {
+   "text": "Bazar ertəsi və çərşənbə axşamı 18:00-dan sonra boşam, başqa günlər olmur",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "Bazar ertəsi və çərşənbə axşamı 18:00-dan sonra boşam, başqa günlər olmur",
+     "kind": "can",
+     "days": [
+      "Mon",
+      "Tue"
+     ],
+     "start": "18:00",
+     "end": "24:00"
+    }
+   ]
+  },
+  {
+   "text": "Şənbə günü gəlmək istəməzdim, amma başqa yol yoxdursa olar",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "Şənbə günü gəlmək istəməzdim, amma başqa yol yoxdursa olar",
+     "kind": "rather_not",
+     "days": [
+      "Sat"
+     ],
+     "start": "00:00",
+     "end": "24:00"
+    }
+   ]
+  },
+  {
+   "text": "Yaxşı, sabahınız xeyir",
+   "ok": true,
+   "check": [],
+   "rules": []
+  },
+  {
+   "text": "Hər gün 13-dən 14-ə kimi nahar fasiləm var, ancaq onda",
+   "ok": false,
+   "check": [],
+   "rules": [
+    {
+     "quote": "Hər gün 13-dən 14-ə kimi nahar fasiləm var",
+     "kind": "cannot",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "start": "13:00",
+     "end": "14:00"
+    }
+   ]
+  },
+  {
+   "text": "Cümə axşamı saat 10-dan 12-yə kimi iclasım var, qalan vaxt boşam",
+   "ok": false,
+   "check": [],
+   "rules": [
+    {
+     "quote": "Cümə axşamı saat 10-dan 12-yə kimi iclasım var, qalan vaxt boşam",
+     "kind": "cannot",
+     "days": [
+      "Thu"
+     ],
+     "start": "10:00",
+     "end": "12:00"
+    },
+    {
+     "quote": "Cümə axşamı saat 10-dan 12-yə kimi iclasım var, qalan vaxt boşam",
+     "kind": "can",
+     "days": [
+      "Thu"
+     ],
+     "start": "00:00",
+     "end": "10:00"
+    },
+    {
+     "quote": "Cümə axşamı saat 10-dan 12-yə kimi iclasım var, qalan vaxt boşam",
+     "kind": "can",
+     "days": [
+      "Thu"
+     ],
+     "start": "12:00",
+     "end": "24:00"
+    }
+   ]
+  },
+  {
+   "text": "Bazar günü istənilən saatda olar, digər günlər işləyirəm",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "digər günlər işləyirəm",
+     "kind": "cannot",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+     ],
+     "start": "00:00",
+     "end": "24:00"
+    }
+   ]
+  },
+  {
+   "text": "Sabah saat 17-dən sonra vaxtım var, o biri günlər yoxdur",
+   "ok": false,
+   "check": [],
+   "rules": [
+    {
+     "quote": "Sabah saat 17-dən sonra vaxtım var, o biri günlər yoxdur",
+     "kind": "can",
+     "days": [
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+     ],
+     "start": "17:00",
+     "end": "24:00"
+    },
+    {
+     "quote": "Sabah saat 17-dən sonra vaxtım var, o biri günlər yoxdur",
+     "kind": "cannot",
+     "days": [
+      "Mon"
+     ],
+     "start": "00:00",
+     "end": "24:00"
+    },
+    {
+     "quote": "Sabah saat 17-dən sonra vaxtım var, o biri günlər yoxdur",
+     "kind": "cannot",
+     "days": [
+      "Sun"
+     ],
+     "start": "00:00",
+     "end": "24:00"
+    }
+   ]
+  },
+  {
+   "text": "İş günləri olmaz mənə",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "İş günləri olmaz mənə",
+     "kind": "cannot",
+     "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+     ],
+     "start": "00:00",
+     "end": "24:00"
+    }
+   ]
+  },
+  {
+   "text": "Şənbə 15:00-a kimi işdəyəm",
+   "ok": true,
+   "check": [],
+   "rules": [
+    {
+     "quote": "Şənbə 15:00-a kimi işdəyəm",
+     "kind": "cannot",
+     "days": [
+      "Sat"
+     ],
+     "start": "00:00",
+     "end": "15:00"
+    }
+   ]
+  },
+  {
+   "text": "Mənim üçün fərq etməz, siz necə istəsəniz",
+   "ok": true,
+   "check": [],
+   "rules": []
+  }
+ ]
+}

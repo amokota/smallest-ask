@@ -1,0 +1,26 @@
+{
+ "model": "qwen3.5:9b",
+ "someone_must_be_asked": [
+  1,
+  10
+ ],
+ "a_time_suits_all": [
+  1,
+  10
+ ],
+ "right_time_whatever_the_names": [
+  5,
+  20
+ ],
+ "answer_not_complete": 1,
+ "smallest_ask_on_the_same_groups": {
+  "right": [
+   15,
+   20
+  ],
+  "right_time_whatever_the_names": [
+   19,
+   20
+  ]
+ }
+}

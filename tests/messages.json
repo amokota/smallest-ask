@@ -1,0 +1,2040 @@
+{
+"seen": [
+{
+"text": "I can do Tuesday or Thursday after 6",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Tue",
+"Thu"
+],
+"start": "18:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Mondays are out for me, otherwise fine",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Mon"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "any evening from 7 works except Wednesday",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri",
+"Sat",
+"Sun"
+],
+"start": "19:00",
+"end": "24:00"
+},
+{
+"kind": "cannot",
+"days": [
+"Wed"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "I'm at work until 5:30 on weekdays, weekend is totally free",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri"
+],
+"start": "00:00",
+"end": "17:30"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "only Saturday, before 3pm",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Sat"
+],
+"start": "00:00",
+"end": "15:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Friday I have the dentist 4 to 5, rest is ok",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Fri"
+],
+"start": "16:00",
+"end": "17:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "whenever, I'm on holiday",
+"rules": [],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "not before 10 please, any day",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri",
+"Sat",
+"Sun"
+],
+"start": "00:00",
+"end": "10:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "kids go to bed at 8 so I can only join after that, but not on Sunday",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri",
+"Sat",
+"Sun"
+],
+"start": "20:00",
+"end": "24:00"
+},
+{
+"kind": "cannot",
+"days": [
+"Sun"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Tue 14-16 or Wed all day",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Tue"
+],
+"start": "14:00",
+"end": "16:00"
+},
+{
+"kind": "can",
+"days": [
+"Wed"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "I'd rather not do Sunday but I can if needed",
+"rules": [
+{
+"kind": "rather_not",
+"days": [
+"Sun"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "free Mon-Thu 12 to 2",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu"
+],
+"start": "12:00",
+"end": "14:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "can't do the weekend, and Thursday I leave at 6pm",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Sat",
+"Sun"
+],
+"start": "00:00",
+"end": "24:00"
+},
+{
+"kind": "cannot",
+"days": [
+"Thu"
+],
+"start": "18:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "evenings are bad, I teach from 5 every weekday",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri"
+],
+"start": "17:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Wednesday or Friday, both from noon",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Wed",
+"Fri"
+],
+"start": "12:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "I have gym Tuesday 6-7:30pm but I could move it",
+"rules": [
+{
+"kind": "rather_not",
+"days": [
+"Tue"
+],
+"start": "18:00",
+"end": "19:30"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Working nights this week so nothing before 3pm",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri",
+"Sat",
+"Sun"
+],
+"start": "00:00",
+"end": "15:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Thursday is the only day I can't",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Thu"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Salı ve perşembe 18'den sonra uygunum",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Tue",
+"Thu"
+],
+"start": "18:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Hafta sonu olmaz, hafta içi her gün 17:00'den sonra olur",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Sat",
+"Sun"
+],
+"start": "00:00",
+"end": "24:00"
+},
+{
+"kind": "can",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri"
+],
+"start": "17:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Cuma hariç bana uyar",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Fri"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Pazar günü öğlene kadar müsaitim sadece",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Sun"
+],
+"start": "00:00",
+"end": "12:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Çarşamba kursum var 19-21 arası, diğer zamanlar boşum",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Wed"
+],
+"start": "19:00",
+"end": "21:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Pazartesi olmasa daha iyi ama mecbursak gelirim",
+"rules": [
+{
+"kind": "rather_not",
+"days": [
+"Mon"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Mən şənbə günü bütün gün boşam, başqa gün ala bilmirəm",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Sat"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Bazar ertəsi və cümə olmaz",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Mon",
+"Fri"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Hər gün saat 6-dan sonra gələ bilərəm",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri",
+"Sat",
+"Sun"
+],
+"start": "18:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "İş günləri 9-dan 18-ə kimi işləyirəm",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri"
+],
+"start": "09:00",
+"end": "18:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Cümə axşamı 15:00-dan sonra olar, bazar da olar",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Thu"
+],
+"start": "15:00",
+"end": "24:00"
+},
+{
+"kind": "can",
+"days": [
+"Sun"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Mənə fərqi yoxdur, nə vaxt olsa gəlirəm",
+"rules": [],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Weekday lunch 12-13:30 is the only slot I have",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri"
+],
+"start": "12:00",
+"end": "13:30"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Tuesday's no good and neither is Friday morning",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Tue"
+],
+"start": "00:00",
+"end": "24:00"
+},
+{
+"kind": "cannot",
+"days": [
+"Fri"
+],
+"start": "00:00",
+"end": "12:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "I finish work at 4 on Wednesday and Thursday, those two are my options",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Wed",
+"Thu"
+],
+"start": "16:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Saturday I'm driving to my parents, back Sunday around noon. Everything else works",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Sat"
+],
+"start": "00:00",
+"end": "24:00"
+},
+{
+"kind": "cannot",
+"days": [
+"Sun"
+],
+"start": "00:00",
+"end": "12:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Mon 17:00-20:00 or Thu 17:00-20:00",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Mon",
+"Thu"
+],
+"start": "17:00",
+"end": "20:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Prefer to skip Friday evening, from 6, but if it's the only way ok",
+"rules": [
+{
+"kind": "rather_not",
+"days": [
+"Fri"
+],
+"start": "18:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "I've got a class every day until 3",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri",
+"Sat",
+"Sun"
+],
+"start": "00:00",
+"end": "15:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Sunday afternoon between 1 and 5 suits me, no other time",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Sun"
+],
+"start": "13:00",
+"end": "17:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Salı günü 15:00-18:00 arası toplantım var, onun dışında uygunum",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Tue"
+],
+"start": "15:00",
+"end": "18:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Sadece çarşamba akşamı 19'dan sonra gelebilirim",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Wed"
+],
+"start": "19:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Hafta içi 18:30'a kadar çalışıyorum",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri"
+],
+"start": "00:00",
+"end": "18:30"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Cumartesi olur, pazar da 14'ten sonra olur",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Sat"
+],
+"start": "00:00",
+"end": "24:00"
+},
+{
+"kind": "can",
+"days": [
+"Sun"
+],
+"start": "14:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Perşembe halı saha var 20-22, istersem ertelerim",
+"rules": [
+{
+"kind": "rather_not",
+"days": [
+"Thu"
+],
+"start": "20:00",
+"end": "22:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Pazartesi ve salı hiç olmaz",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Mon",
+"Tue"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Her gün öğleden önce müsaitim, 12'ye kadar",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri",
+"Sat",
+"Sun"
+],
+"start": "00:00",
+"end": "12:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Bana her zaman uyar",
+"rules": [],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Çərşənbə günü saat 17-dən sonra boşam, qalan günlər işdəyəm",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Wed"
+],
+"start": "17:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Çərşənbə axşamı olmaz, həkimə gedirəm",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Tue"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Həftəsonu istənilən vaxt gələ bilərəm, iş günləri yox",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Sat",
+"Sun"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Cümə günü 14:00-16:00 arası dərsim var, başqa vaxt olar",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Fri"
+],
+"start": "14:00",
+"end": "16:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Bazar günü gəlmək istəmirəm, amma lazımdırsa gələrəm",
+"rules": [
+{
+"kind": "rather_not",
+"days": [
+"Sun"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Bazar ertəsi və cümə axşamı saat 18:00-dan 21:00-a kimi olar",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Mon",
+"Thu"
+],
+"start": "18:00",
+"end": "21:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Hər gün 10-dan əvvəl olmaz",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri",
+"Sat",
+"Sun"
+],
+"start": "00:00",
+"end": "10:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Şənbə səhər 9-dan 13-ə kimi, başqa vaxtım yoxdur",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Sat"
+],
+"start": "09:00",
+"end": "13:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Thursday from 5 is good, same for Friday",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Thu",
+"Fri"
+],
+"start": "17:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "I'm away Monday through Wednesday, after that I'm all yours",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Mon",
+"Tue",
+"Wed"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Saturday morning until noon, nothing else works",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Sat"
+],
+"start": "00:00",
+"end": "12:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Got a doctor's appointment Tuesday at 11, should be done by 12:30",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Tue"
+],
+"start": "11:00",
+"end": "12:30"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "I pick up my son at 4 every weekday so I need to be done by 3:30",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri"
+],
+"start": "15:30",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Totally open this week",
+"rules": [],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Sundays are for family, please no",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Sun"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Between 6 and 9 in the evening, Monday to Thursday",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu"
+],
+"start": "18:00",
+"end": "21:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Friday would be a pain because of traffic but I can make it",
+"rules": [
+{
+"kind": "rather_not",
+"days": [
+"Fri"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "My shift ends at 2pm on Tuesday and Friday, other days I'm off",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Tue",
+"Fri"
+],
+"start": "00:00",
+"end": "14:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Cuma akşamı 6'dan sonra ve cumartesi bütün gün boşum",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Fri"
+],
+"start": "18:00",
+"end": "24:00"
+},
+{
+"kind": "can",
+"days": [
+"Sat"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Salı sabahı olmaz, öğlen 12'den sonra gelirim, diğer günler farketmez",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Tue"
+],
+"start": "00:00",
+"end": "12:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Hafta sonu şehir dışındayım",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Sat",
+"Sun"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Her akşam 8'den sonra olur",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri",
+"Sat",
+"Sun"
+],
+"start": "20:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Pazartesi 10-13 arası dersim var",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Mon"
+],
+"start": "10:00",
+"end": "13:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Sadece hafta sonu gelebilirim",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Sat",
+"Sun"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Çarşamba pek istemem ama olursa olsun",
+"rules": [
+{
+"kind": "rather_not",
+"days": [
+"Wed"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Perşembe 17:30'da çıkmam lazım",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Thu"
+],
+"start": "17:30",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Salı, çarşamba ve cuma öğleden sonra 2 ile 5 arası müsaitim",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Tue",
+"Wed",
+"Fri"
+],
+"start": "14:00",
+"end": "17:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Pazar hariç her gün 19:00'dan sonra gelirim",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri",
+"Sat"
+],
+"start": "19:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Şənbə və bazar günü şəhərdə olmayacam",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Sat",
+"Sun"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Cümə axşamı saat 16-ya kimi işdəyəm",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Thu"
+],
+"start": "00:00",
+"end": "16:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Yalnız bazar ertəsi axşam 7-dən sonra vaxtım var",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Mon"
+],
+"start": "19:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Mənə istənilən gün uyğundur",
+"rules": [],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Çərşənbə axşamı və cümə günü 15:00-dan 18:00-a qədər boşam",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Tue",
+"Fri"
+],
+"start": "15:00",
+"end": "18:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "İş günləri 18-dən sonra, şənbə isə bütün gün olar",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri"
+],
+"start": "18:00",
+"end": "24:00"
+},
+{
+"kind": "can",
+"days": [
+"Sat"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Bazar günü saat 12-yə qədər yatıram, sonra olar",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Sun"
+],
+"start": "00:00",
+"end": "12:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Çərşənbə günü idmanım var 18-20, amma keçirə bilərəm",
+"rules": [
+{
+"kind": "rather_not",
+"days": [
+"Wed"
+],
+"start": "18:00",
+"end": "20:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Bazar ertəsi olmaz, cümə də olmaz",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Mon",
+"Fri"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Hər gün saat 9-dan 12-yə kimi boşam",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri",
+"Sat",
+"Sun"
+],
+"start": "09:00",
+"end": "12:00"
+}
+],
+"today": "Mon",
+"about_time": true
+}
+],
+"new": [
+{
+"text": "tues after 5pm works, or weds after 5pm",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Tue",
+"Wed"
+],
+"start": "17:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "cant do mon or tue, crazy week at work",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Mon",
+"Tue"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "I'm free Friday between 10am and 2pm and that's it",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Fri"
+],
+"start": "10:00",
+"end": "14:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Every day but Saturday is fine",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Sat"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Wednesday I have a flight at 13:00, back Thursday night. Rest of the week I'm around",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Wed"
+],
+"start": "13:00",
+"end": "24:00"
+},
+{
+"kind": "cannot",
+"days": [
+"Thu"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "not a morning person, please nothing before 11",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri",
+"Sat",
+"Sun"
+],
+"start": "00:00",
+"end": "11:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Tomorrow evening from 6:30 would be perfect, can't do the other days",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Wed"
+],
+"start": "18:30",
+"end": "24:00"
+}
+],
+"today": "Tue",
+"about_time": true
+},
+{
+"text": "I could do Sunday but honestly I'd prefer not to",
+"rules": [
+{
+"kind": "rather_not",
+"days": [
+"Sun"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "My course is Tue and Thu 18:00-19:30, otherwise free",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Tue",
+"Thu"
+],
+"start": "18:00",
+"end": "19:30"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Monday to Friday I only have time between 12 and 1",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri"
+],
+"start": "12:00",
+"end": "13:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "haha ok, who brings the snacks?",
+"rules": [],
+"today": "Mon",
+"about_time": false
+},
+{
+"text": "I'm flexible, you pick",
+"rules": [],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Thursday after 8pm, or anytime Saturday",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Thu"
+],
+"start": "20:00",
+"end": "24:00"
+},
+{
+"kind": "can",
+"days": [
+"Sat"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "I look after grandma on Wednesdays until 17:00",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Wed"
+],
+"start": "00:00",
+"end": "17:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "weekends only, and not before noon",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Sat",
+"Sun"
+],
+"start": "12:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Friday night I have a concert, starts at 9, I leave home at 8",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Fri"
+],
+"start": "20:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "salı 18:30 dan sonra olur bana",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Tue"
+],
+"start": "18:30",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Çarşamba ve cuma günleri çalışıyorum, diğer günler boşum",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Wed",
+"Fri"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Yarın olmaz, sınavım var. Ondan sonrası serbest",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Tue"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Cumartesi 11 ile 15 arası uygunum, başka zamanım yok",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Sat"
+],
+"start": "11:00",
+"end": "15:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Pazar kahvaltıya gidiyoruz, 13'e kadar yokum",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Sun"
+],
+"start": "00:00",
+"end": "13:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Tamamdır, teşekkürler!",
+"rules": [],
+"today": "Mon",
+"about_time": false
+},
+{
+"text": "Hafta içi akşamları 20:00'den sonra müsaitim",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri"
+],
+"start": "20:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Perşembe akşamı maç var, mecbur kalırsak izlemem",
+"rules": [
+{
+"kind": "rather_not",
+"days": [
+"Thu"
+],
+"start": "18:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Her gün 9-18 çalışıyorum",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri",
+"Sat",
+"Sun"
+],
+"start": "09:00",
+"end": "18:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Pazartesi 16:00'da çıkmam gerekiyor, salı hiç yokum",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Mon"
+],
+"start": "16:00",
+"end": "24:00"
+},
+{
+"kind": "cannot",
+"days": [
+"Tue"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Bana cuma olur, saat 14'ten önce ama",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Fri"
+],
+"start": "00:00",
+"end": "14:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Çalışmıyorum bu hafta, istediğiniz zaman",
+"rules": [],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Cümə günü axşam 7-dən sonra gələ bilərəm, başqa gün yox",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Fri"
+],
+"start": "19:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Çərşənbə günü olmaz",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Wed"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Bazar ertəsi və çərşənbə axşamı 18:00-dan sonra boşam, başqa günlər olmur",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Mon",
+"Tue"
+],
+"start": "18:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Şənbə günü gəlmək istəməzdim, amma başqa yol yoxdursa olar",
+"rules": [
+{
+"kind": "rather_not",
+"days": [
+"Sat"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Yaxşı, sabahınız xeyir",
+"rules": [],
+"today": "Mon",
+"about_time": false
+},
+{
+"text": "Hər gün 13-dən 14-ə kimi nahar fasiləm var, ancaq onda",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri",
+"Sat",
+"Sun"
+],
+"start": "13:00",
+"end": "14:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Cümə axşamı saat 10-dan 12-yə kimi iclasım var, qalan vaxt boşam",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Thu"
+],
+"start": "10:00",
+"end": "12:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Bazar günü istənilən saatda olar, digər günlər işləyirəm",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Sun"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Sabah saat 17-dən sonra vaxtım var, o biri günlər yoxdur",
+"rules": [
+{
+"kind": "can",
+"days": [
+"Thu"
+],
+"start": "17:00",
+"end": "24:00"
+}
+],
+"today": "Wed",
+"about_time": true
+},
+{
+"text": "İş günləri olmaz mənə",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Mon",
+"Tue",
+"Wed",
+"Thu",
+"Fri"
+],
+"start": "00:00",
+"end": "24:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Şənbə 15:00-a kimi işdəyəm",
+"rules": [
+{
+"kind": "cannot",
+"days": [
+"Sat"
+],
+"start": "00:00",
+"end": "15:00"
+}
+],
+"today": "Mon",
+"about_time": true
+},
+{
+"text": "Mənim üçün fərq etməz, siz necə istəsəniz",
+"rules": [],
+"today": "Mon",
+"about_time": true
+}
+]
+}
