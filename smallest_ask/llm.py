@@ -6,7 +6,7 @@ import json
 import os
 import urllib.request
 
-OLLAMA = os.environ.get("OLLAMA_URL", "http://localhost:11434")
+OLLAMA = os.environ.get("OLLAMA_URL", "http://127.0.0.1:11434")
 MODEL = os.environ.get("SMALLEST_ASK_MODEL", "qwen3.5:9b")
 
 

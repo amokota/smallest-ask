@@ -27,7 +27,7 @@ Local 9B model, on 40 messages written and labelled before the reader saw them:
 | | |
 |---|---|
 | Messages read exactly right, all 7 days | 33 of 40 |
-| Time for each message | 4.6 seconds |
+| Time for each message | 4.6 seconds, of which about 2 were a slow way to reach Ollama on Windows, fixed since |
 
 The same 20 groups of four people, a one hour meeting:
 
